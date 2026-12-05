@@ -1,5 +1,5 @@
 ---
-name: new-app-setup
+name: android-new-app-setup-skill
 description: 新しいAndroidアプリ（Kotlin / Flutter）を作り始めるときの初期設定。iOSの署名は扱わない。専用の署名鍵の作成と1Passwordへの保存、Notionへの登録、GitHub非公開リポジトリへのpush、初回ビルド、全項目の最終チェックまでを行う。「新しいアプリを作る」「アプリを新規作成」「新規プロジェクトを立ち上げて」「このアプリの初期設定をして」などの依頼では、署名やNotionに触れていなくても必ず使う。既存アプリの機能追加や不具合修正には使わない。
 ---
 
@@ -24,7 +24,7 @@ description: 新しいAndroidアプリ（Kotlin / Flutter）を作り始める�
 ## 前提
 
 - 必要なコマンド：`op`（1Password CLI、サインイン済み）、`jq`、`gh`（認証済み）、`openssl`、`shasum`、JDK（`keytool`）、Android SDK（`ANDROID_HOME`、既定は `~/Library/Android/sdk`）。最初に `command -v op jq gh openssl shasum keytool` で確認し、足りなければ止めて報告する。
-- 以下の `<このスキル>` は `~/.claude/skills/new-app-setup` に読み替える。
+- 以下の `<このスキル>` は `~/.claude/skills/android-new-app-setup-skill` に読み替える。
 
 ## 手順
 
